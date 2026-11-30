@@ -1480,3 +1480,337 @@ footer p {
     min-height: 235px;
   }
 }
+
+.matchday-section {
+  margin-top: 76px;
+  margin-bottom: 76px;
+}
+
+.matchday-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.matchday-heading h2 {
+  margin-bottom: 8px;
+}
+
+.matchday-heading > div:first-child > p {
+  max-width: 560px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.countdown-card {
+  min-width: 205px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 14px 18px;
+  border: 1px solid #f2dfd7;
+  border-radius: 10px;
+  background: #fff8f4;
+}
+
+.countdown-label,
+.award-label {
+  color: #a64b31;
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.countdown-card strong {
+  color: #172538;
+  font-size: 1.15rem;
+}
+
+.countdown-card > span:last-child {
+  color: var(--muted);
+  font-size: 0.72rem;
+}
+
+.matchday-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(300px, 0.8fr);
+  gap: 22px;
+  align-items: stretch;
+}
+
+.matchday-content {
+  display: grid;
+  gap: 18px;
+}
+
+.matchday-perks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.perk-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 17px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--card-bg);
+}
+
+.perk-icon {
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  background: #fff1e9;
+  font-size: 1.2rem;
+}
+
+.perk-card h3,
+.matchday-award h3,
+.matchday-schedule h3,
+.venue-heading h3 {
+  color: #182638;
+  font-size: 0.95rem;
+}
+
+.perk-card p,
+.matchday-award p {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.55;
+}
+
+.matchday-award {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 19px;
+  border: 1px solid #f0dfb8;
+  border-radius: 10px;
+  background: #fffaf0;
+}
+
+.award-icon {
+  width: 46px;
+  height: 46px;
+  flex: 0 0 46px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #f4c65e;
+  color: #68460a;
+  font-size: 1.4rem;
+}
+
+.matchday-schedule {
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--card-bg);
+}
+
+.matchday-schedule h3 {
+  margin-bottom: 15px;
+}
+
+.matchday-schedule ol {
+  display: grid;
+  gap: 13px;
+  list-style: none;
+}
+
+.matchday-schedule li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.matchday-schedule li > span {
+  color: var(--primary-dark);
+  font-size: 0.7rem;
+  font-weight: 850;
+  letter-spacing: 0.06em;
+}
+
+.matchday-schedule li strong,
+.matchday-schedule li small {
+  display: block;
+}
+
+.matchday-schedule li strong {
+  color: #334155;
+  font-size: 0.8rem;
+}
+
+.matchday-schedule li small {
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 0.74rem;
+  line-height: 1.5;
+}
+
+.venue-card {
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--card-bg);
+  box-shadow: 0 12px 35px rgba(32, 48, 34, 0.045);
+}
+
+.venue-heading {
+  padding: 21px 21px 14px;
+}
+
+.venue-heading .section-eyebrow {
+  margin-bottom: 5px;
+}
+
+.venue-heading h3 {
+  font-size: 1.15rem;
+}
+
+.venue-heading p {
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.venue-map {
+  height: 290px;
+  background: #e8edf0;
+}
+
+.venue-map iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.venue-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px 20px 8px;
+}
+
+.directions-link,
+.copy-venue-button {
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 13px;
+  border: 1px solid #e4e8ee;
+  border-radius: 7px;
+  color: #26364a;
+  font: inherit;
+  font-size: 0.76rem;
+  font-weight: 750;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 180ms ease, border-color 180ms ease;
+}
+
+.directions-link {
+  border-color: #172538;
+  background: #172538;
+  color: #fff;
+}
+
+.directions-link span {
+  color: var(--accent);
+}
+
+.directions-link:hover {
+  background: #263b56;
+}
+
+.copy-venue-button {
+  background: #fff;
+}
+
+.copy-venue-button:hover {
+  border-color: var(--primary);
+  background: #fff8f4;
+}
+
+.copy-status {
+  min-height: 24px;
+  padding: 0 20px 12px;
+  color: #557d24;
+  font-size: 0.72rem;
+}
+
+@media (max-width: 800px) {
+  .matchday-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .venue-map {
+    height: 320px;
+  }
+}
+
+@media (max-width: 600px) {
+  .matchday-section {
+    margin-top: 48px;
+    margin-bottom: 48px;
+  }
+
+  .matchday-heading {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 17px;
+  }
+
+  .countdown-card {
+    min-width: 0;
+  }
+
+  .matchday-perks {
+    grid-template-columns: 1fr;
+  }
+
+  .venue-map {
+    height: 260px;
+  }
+}
+
+body {
+  position: relative;
+  isolation: isolate;
+}
+
+body::before {
+  position: fixed;
+  z-index: -1;
+  inset: -12%;
+  background:
+    radial-gradient(ellipse at 18% 24%, rgba(255, 112, 67, 0.12), transparent 34%),
+    radial-gradient(ellipse at 82% 35%, rgba(72, 123, 190, 0.09), transparent 33%),
+    radial-gradient(ellipse at 48% 88%, rgba(255, 189, 105, 0.1), transparent 38%);
+  content: "";
+  filter: blur(28px);
+  pointer-events: none;
+  animation: page-background-drift 24s ease-in-out infinite alternate;
+}
+
+@keyframes page-background-drift {
+  from {
+    transform: translate3d(-1.5%, -1%, 0) scale(1);
+  }
+  to {
+    transform: translate3d(1.5%, 1.4%, 0) scale(1.04);
+  }
+}
