@@ -1,0 +1,13 @@
+# Secret environment variables & API keys
+.env
+
+# Dependencies & build folders
+node_modules/
+
+# Temporary notes or log files
+*.log
+notes.txt
+
+# OS generated junk files
+.DS_Store
+Thumbs.db
