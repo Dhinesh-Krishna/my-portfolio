@@ -1,0 +1,76 @@
+const form = document.getElementById('registrationForm');
+const teamsTableBody = document.getElementById('teamsTableBody');
+const teamCountEl = document.getElementById('teamCount');
+const modal = document.getElementById('successModal');
+const modalMessage = document.getElementById('modalMessage');
+const closeModalBtn = document.getElementById('closeModalBtn');
+
+let registeredCount = 3;
+const maxSlots = 16;
+
+form.addEventListener('submit', function (event) {
+  event.preventDefault();
+
+  if (registeredCount >= maxSlots) {
+    alert('Sorry, all 16 tournament slots are full!');
+    return;
+  }
+
+  // Capture form inputs
+  const teamName = document.getElementById('teamName').value.trim();
+  const locality = document.getElementById('locality').value;
+  const category = document.getElementById('category').value;
+  const captainName = document.getElementById('captainName').value.trim();
+  const playersInput = document.getElementById('players').value.trim();
+
+  // Validate squad size (5 to 8 players)
+  const playerList = playersInput
+    .split(',')
+    .map((p) => p.trim())
+    .filter((p) => p.length > 0);
+
+  if (playerList.length < 5 || playerList.length > 8) {
+    alert(`Please enter between 5 and 8 players separated by commas. You entered ${playerList.length}.`);
+    return;
+  }
+
+  // Increment count & append new row to table
+  registeredCount++;
+  teamCountEl.textContent = registeredCount;
+
+  const newRow = document.createElement('tr');
+  newRow.innerHTML = `
+    <td>${registeredCount}</td>
+    <td>${escapeHTML(teamName)}</td>
+    <td>${escapeHTML(locality)}</td>
+    <td>${escapeHTML(category)}</td>
+    <td>${escapeHTML(captainName)}</td>
+    <td><span class="status-pending">Pending Payment</span></td>
+  `;
+  teamsTableBody.appendChild(newRow);
+
+  // Show confirmation modal
+  modalMessage.textContent = `Team "${teamName}" (Captain: ${captainName}, ${playerList.length} players) has been provisionally registered for Slot #${registeredCount}.`;
+  modal.classList.remove('hidden');
+
+  // Reset form
+  form.reset();
+});
+
+closeModalBtn.addEventListener('click', function () {
+  modal.classList.add('hidden');
+});
+
+// Close modal when clicking outside the box
+modal.addEventListener('click', function (event) {
+  if (event.target === modal) {
+    modal.classList.add('hidden');
+  }
+});
+
+// Prevent HTML injection in table rows
+function escapeHTML(str) {
+  const div = document.createElement('div');
+  div.textContent = str;
+  return div.innerHTML;
+}

@@ -1,45 +1,227 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dhinesh Krishna | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Namma Bengaluru 5v5 Football Cup 2026</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <header>
-        <nav aria-label="Main navigation">
-            <a href="#" aria-label="Dhinesh Krishna home">Dhinesh Krishna</a>
-            <a href="#about">About</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
+  <nav class="site-nav container" aria-label="Main navigation">
+    <a class="brand" href="#" aria-label="Namma Bengaluru Football Cup home">
+      <span class="brand-mark">NB</span>
+      <span>NAMMA <strong>FC</strong></span>
+    </a>
+    <div class="nav-links">
+      <a href="#tournament">Tournament</a>
+      <a href="#teams">Teams</a>
+      <a href="#registration">Registration</a>
+    </div>
+    <a class="nav-cta" href="#registration">Join the cup <span aria-hidden="true">↗</span></a>
+  </nav>
 
-    <main>
-        <section id="about">
-            <h1>Hello, I'm Dhinesh.</h1>
-            <p>I build thoughtful and accessible digital experiences, with a focus on clean design and reliable code.</p>
-            <a class="button" href="#projects">View my work</a>
-        </section>
+  <header class="hero">
+    <div class="container">
+      <div class="hero-copy">
+        <span class="badge"><span class="live-dot"></span> Bengaluru • 5v5 • December 2026</span>
+        <h1>One city.<br /><span>One beautiful</span><br />game.</h1>
+        <p>Bring your crew. Own the pitch. Bengaluru's grassroots football weekend is back under the lights.</p>
+        <div class="hero-actions">
+          <a class="hero-button" href="#registration">Register your team <span aria-hidden="true">→</span></a>
+          <a class="text-link" href="#tournament">Explore the tournament <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-note"><span class="note-icon" aria-hidden="true">✦</span> 16 teams. 2 days. All heart.</div>
+      </div>
+      <div class="hero-visual" aria-label="Football players competing under stadium lights">
+        <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Footballers contesting the ball during a match" />
+        <div class="visual-caption"><span class="caption-ball" aria-hidden="true">⚽</span><span><strong>Feel the game</strong><small>KickOff Arena · Indiranagar</small></span></div>
+        <div class="visual-stamp"><strong>2026</strong><span>THE CUP<br />IS ON</span></div>
+      </div>
+      <div class="hero-highlights">
+        <div class="highlight-box">
+          <span class="highlight-label">Match days</span>
+          <strong>Dec 19–20</strong>
+          <span>2026</span>
+        </div>
+        <div class="highlight-box">
+          <span class="highlight-label">The venue</span>
+          <strong>KickOff Arena</strong>
+          <span>Indiranagar, Bengaluru</span>
+        </div>
+        <div class="highlight-box">
+          <span class="highlight-label">Prize pool</span>
+          <strong>₹50,000</strong>
+          <span>+ trophies</span>
+        </div>
+        <div class="highlight-box">
+          <span class="highlight-label">Team entry</span>
+          <strong>₹3,500</strong>
+          <span>Per team</span>
+        </div>
+      </div>
+    </div>
+  </header>
 
-        <section id="projects">
-            <h2>Featured Projects</h2>
-            <article class="project">
-                <h3>Portfolio Website</h3>
-                <p>A responsive personal website built to showcase my skills, projects, and professional experience.</p>
-            </article>
-        </section>
+  <main class="container main-grid">
+    <!-- Tournament Details & Rules -->
+    <section class="info-card" id="tournament">
+      <span class="section-eyebrow">The essentials</span>
+      <h2>Made for the love of the game.</h2>
+      <p class="section-intro">Fast matches, friendly competition, and a proper Bengaluru football atmosphere.</p>
+      <ul>
+        <li><strong>Format:</strong> Group Stage + Knockout (5 playing + 3 rolling subs).</li>
+        <li><strong>Match Duration:</strong> 15 mins each half (3 mins halftime).</li>
+        <li><strong>Surface:</strong> FIFA-grade artificial turf (Studs not allowed; turf shoes/flats only).</li>
+        <li><strong>Reporting Time:</strong> 30 minutes prior to scheduled kick-off.</li>
+        <li><strong>Age Category:</strong> Open (16+ years, valid govt. ID required at venue).</li>
+      </ul>
 
-        <section id="contact">
-            <h2>Let's Connect</h2>
-            <p>Have a question or an opportunity? I'd be happy to hear from you.</p>
-            <a class="button" href="mailto:hello@example.com">Send a message</a>
-        </section>
-    </main>
+      <div class="organizer-box">
+        <div class="organizer-icon" aria-hidden="true">✦</div>
+        <h3>Need a hand?</h3>
+        <p><strong>Organizer:</strong> Bengaluru Grassroots Sports Club</p>
+        <p><strong>Contact:</strong> +91 98450 12345</p>
+        <p><strong>Email:</strong> register@nammabengalurucup.in</p>
+      </div>
+    </section>
 
-    <footer>
-        <p>&copy; 2026 Dhinesh Krishna. All rights reserved.</p>
-    </footer>
+    <!-- Registration Form -->
+    <section class="form-card" id="registration">
+      <span class="section-eyebrow">Your moment starts here</span>
+      <h2>Save your team's spot.</h2>
+      <p class="subtitle">Fill in your squad details below to lock your slot (16 teams max).</p>
+
+      <form id="registrationForm">
+        <div class="form-group">
+          <label for="teamName">Team Name *</label>
+          <input type="text" id="teamName" placeholder="e.g., Koramangala Strikers FC" required />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="locality">Bengaluru Area / Locality *</label>
+            <select id="locality" required>
+              <option value="">Select Area</option>
+              <option value="Indiranagar">Indiranagar</option>
+              <option value="Koramangala">Koramangala</option>
+              <option value="Whitefield">Whitefield</option>
+              <option value="HSR Layout">HSR Layout</option>
+              <option value="Jayanagar">Jayanagar</option>
+              <option value="Electronic City">Electronic City</option>
+              <option value="Yelahanka">Yelahanka</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="category">Team Category *</label>
+            <select id="category" required>
+              <option value="Open Amateur">Open Amateur</option>
+              <option value="Corporate">Corporate</option>
+              <option value="College">College</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="captainName">Captain Full Name *</label>
+            <input type="text" id="captainName" placeholder="e.g., Rohan Gowda" required />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Captain WhatsApp Number *</label>
+            <input type="tel" id="phone" placeholder="e.g., 9876543210" pattern="[0-9]{10}" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Captain Email *</label>
+          <input type="email" id="email" placeholder="rohan.fc@example.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="players">Squad List (Min 5, Max 8 Players - Comma Separated) *</label>
+          <textarea id="players" rows="3" placeholder="Rohan Gowda (GK), Karthik S, Arjun Nair, Siddharth M, Vikram R, Rahul K" required></textarea>
+        </div>
+
+        <div class="form-group checkbox-group">
+          <input type="checkbox" id="rulesAgree" required />
+          <label for="rulesAgree">I agree to the tournament rules and confirm all players will wear turf/flat shoes.</label>
+        </div>
+
+        <button type="submit" class="btn-submit">Register Team (₹3,500)</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Registered Teams Live Preview Table -->
+  <section class="container teams-section" id="teams">
+    <div class="teams-header">
+      <div><span class="section-eyebrow">The lineup</span><h2>Teams ready to play</h2></div>
+      <span class="slot-count"><span id="teamCount">3</span> <span>/ 16 spots filled</span></span>
+    </div>
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Team Name</th>
+            <th>Locality</th>
+            <th>Category</th>
+            <th>Captain</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="teamsTableBody">
+          <tr>
+            <td>1</td>
+            <td>Indiranagar United</td>
+            <td>Indiranagar</td>
+            <td>Open Amateur</td>
+            <td>Aakash Menon</td>
+            <td><span class="status-confirmed">Confirmed</span></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Whitefield Tech Titans</td>
+            <td>Whitefield</td>
+            <td>Corporate</td>
+            <td>Prashanth Rao</td>
+            <td><span class="status-confirmed">Confirmed</span></td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>HSR Mavericks FC</td>
+            <td>HSR Layout</td>
+            <td>College</td>
+            <td>Nikhil Verma</td>
+            <td><span class="status-confirmed">Confirmed</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Confirmation Modal -->
+  <div id="successModal" class="modal hidden">
+    <div class="modal-content">
+      <div class="check-icon">⚽</div>
+      <h2>Registration Received!</h2>
+      <p id="modalMessage"></p>
+      <div class="payment-info">
+        <p><strong>UPI ID for Entry Fee (₹3,500):</strong> nammacup@okicici</p>
+        <p class="small-note">Share payment screenshot on WhatsApp (+91 98450 12345) within 24 hours to lock your slot.</p>
+      </div>
+      <button id="closeModalBtn" class="btn-close">Done</button>
+    </div>
+  </div>
+
+  <footer>
+    <a class="brand footer-brand" href="#"><span class="brand-mark">NB</span><span>NAMMA <strong>FC</strong></span></a>
+    <p>Made for Bengaluru's love of the game.<br />© 2026 Namma Bengaluru Football Cup · KickOff Arena, Indiranagar</p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
