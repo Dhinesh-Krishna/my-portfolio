@@ -68,6 +68,25 @@ modal.addEventListener('click', function (event) {
   }
 });
 
+const matchCards = document.querySelectorAll('.match-card');
+
+if ('IntersectionObserver' in window) {
+  document.documentElement.classList.add('has-scroll-reveal');
+
+  const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+
+  matchCards.forEach((card) => revealObserver.observe(card));
+} else {
+  matchCards.forEach((card) => card.classList.add('is-visible'));
+}
+
 // Prevent HTML injection in table rows
 function escapeHTML(str) {
   const div = document.createElement('div');
