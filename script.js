@@ -4,6 +4,9 @@ const teamCountEl = document.getElementById('teamCount');
 const modal = document.getElementById('successModal');
 const modalMessage = document.getElementById('modalMessage');
 const closeModalBtn = document.getElementById('closeModalBtn');
+const matchdayCountdown = document.getElementById('matchdayCountdown');
+const copyVenueBtn = document.getElementById('copyVenueBtn');
+const copyVenueStatus = document.getElementById('copyVenueStatus');
 
 let registeredCount = 3;
 const maxSlots = 16;
@@ -59,6 +62,37 @@ form.addEventListener('submit', function (event) {
 
 closeModalBtn.addEventListener('click', function () {
   modal.classList.add('hidden');
+});
+
+const matchdayStart = new Date(2026, 11, 19);
+const matchdayEnd = new Date(2026, 11, 21);
+
+function updateMatchdayCountdown() {
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+
+  if (today < matchdayStart) {
+    const daysRemaining = Math.ceil((matchdayStart - today) / 86400000);
+    matchdayCountdown.textContent = `${daysRemaining} days to go`;
+  } else if (today < matchdayEnd) {
+    matchdayCountdown.textContent = "It's matchday!";
+  } else {
+    matchdayCountdown.textContent = 'Thanks for playing!';
+  }
+}
+
+updateMatchdayCountdown();
+window.setInterval(updateMatchdayCountdown, 3600000);
+
+copyVenueBtn.addEventListener('click', async function () {
+  const venue = 'KickOff Arena, Indiranagar, Bengaluru';
+
+  try {
+    await navigator.clipboard.writeText(venue);
+    copyVenueStatus.textContent = 'Venue copied to clipboard.';
+  } catch (error) {
+    copyVenueStatus.textContent = 'Could not copy the venue. Use “Get directions” instead.';
+  }
 });
 
 // Close modal when clicking outside the box
